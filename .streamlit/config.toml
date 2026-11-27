@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#060A18"
+secondaryBackgroundColor = "#0F1530"
+textColor = "#E6E9F5"
+borderColor = "#252D55"
+baseRadius = "large"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false

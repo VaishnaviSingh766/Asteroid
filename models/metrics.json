@@ -1,0 +1,78 @@
+{
+  "trained_at": "2026-11-27T09:18:40+00:00",
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "label": "is_potentially_hazardous",
+  "rows_loaded": 6000,
+  "rows_complete": 5075,
+  "hazardous": 1099,
+  "not_hazardous": 3976,
+  "train_size": 4060,
+  "test_size": 1015,
+  "model_a": {
+    "features": [
+      "closest_miss_distance_au",
+      "fastest_relative_velocity_km_s",
+      "eccentricity",
+      "inclination",
+      "semi_major_axis",
+      "perihelion_distance",
+      "aphelion_distance",
+      "orbital_period"
+    ],
+    "precision": 0.5681818181818182,
+    "recall": 0.6818181818181818,
+    "confusion_matrix": {
+      "tn": 681,
+      "fp": 114,
+      "fn": 70,
+      "tp": 150
+    },
+    "name": "Random Forest",
+    "params": {
+      "n_estimators": 300,
+      "class_weight": "balanced"
+    },
+    "feature_importances": {
+      "closest_miss_distance_au": 0.27480790210202255,
+      "fastest_relative_velocity_km_s": 0.13949525068202695,
+      "eccentricity": 0.09633076655072567,
+      "inclination": 0.10023749864038463,
+      "semi_major_axis": 0.0711379618469937,
+      "perihelion_distance": 0.17752937634238683,
+      "aphelion_distance": 0.07162516480702558,
+      "orbital_period": 0.06883607902843414
+    }
+  },
+  "model_b": {
+    "features": [
+      "minimum_orbit_intersection",
+      "absolute_magnitude_h"
+    ],
+    "precision": 0.9953703703703703,
+    "recall": 0.9772727272727273,
+    "confusion_matrix": {
+      "tn": 794,
+      "fp": 1,
+      "fn": 5,
+      "tp": 215
+    },
+    "name": "Decision Tree",
+    "params": {
+      "max_depth": 2
+    },
+    "splits": [
+      {
+        "node": 0,
+        "feature": "minimum_orbit_intersection",
+        "threshold": 0.04991909861564636
+      },
+      {
+        "node": 1,
+        "feature": "absolute_magnitude_h",
+        "threshold": 22.03499984741211
+      }
+    ],
+    "tree_text": "|--- minimum_orbit_intersection <= 0.0499\n|   |--- absolute_magnitude_h <= 22.0350\n|   |   |--- class: True\n|   |--- absolute_magnitude_h >  22.0350\n|   |   |--- class: False\n|--- minimum_orbit_intersection >  0.0499\n|   |--- class: False\n"
+  }
+}

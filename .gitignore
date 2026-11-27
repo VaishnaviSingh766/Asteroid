@@ -1,0 +1,14 @@
+# Secrets: the NASA API key must only ever live in an environment variable
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Raw NASA API responses (each one echoes the request URL, key included)
+cache/
+*.tmp
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
