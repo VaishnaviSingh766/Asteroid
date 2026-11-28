@@ -25,6 +25,7 @@ PAGES = [
     st.Page("pages/comparison.py", title="Model Comparison", icon=":material/compare_arrows:"),
     st.Page("pages/visualization.py", title="Data Visualization", icon=":material/scatter_plot:"),
     st.Page("pages/explorer.py", title="Dataset Explorer", icon=":material/table_view:"),
+    st.Page("pages/live_nasa.py", title="Live NASA View", icon=":material/public:"),
 ]
 
 # The built-in menu is hidden so the brand can sit above the page links.
